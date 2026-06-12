@@ -58,10 +58,10 @@ Google Colab | GitHub | MATLAB | SQL
 ## Education
 
 🎓 **MSc Data Science** — First Class Honours
-Chandigarh University, India (2022-2023)
+Chandigarh University, India (2021-2023)
 
 🎓 **BSc Business ICT**
-Moshi Co-operative University, Tanzania
+Moshi Co-operative University, Tanzania (2018 - 2021)
 
 ---
 
