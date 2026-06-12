@@ -70,7 +70,7 @@ Moshi Co-operative University, Tanzania
 - 🔬 Developing a retinal image classification pipeline for diabetic retinopathy detection
 - 📚 Applying for PhD positions in Deep Learning and Medical Image Analysis
 - 🎤 Active member of Dar Toastmasters Club
-- 👩‍💻 Mentoring young women in ICT in Dar es Salaam
+- 
 
 ---
 
